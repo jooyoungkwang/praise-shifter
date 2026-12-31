@@ -35,7 +35,9 @@ npm run build    # tsc + vite build → dist/
 
 ## 배포
 
-`main` 브랜치에 푸시하면 GitHub Actions(`.github/workflows/deploy.yml`)가 테스트·빌드 후 GitHub Pages로 배포합니다.
+- 현재 배포: GitHub Pages **`main` 브랜치 `/docs` 폴더** (Settings → Pages → Deploy from a branch). `docs/`에 빌드 산출물이 들어 있습니다.
+- 소스를 고친 뒤: `npm test && npm run build` → `dist/`를 `docs/`에 복사 → 커밋·푸시 → 1~2분 뒤 반영.
+- `.github/workflows/deploy.yml`(Actions 테스트·빌드·배포)도 준비돼 있습니다. `workflows` 쓰기 권한이 열리면 이 워크플로로 옮길 수 있으며, 그때는 Settings → Pages → Source를 **GitHub Actions**로 바꿉니다.
 
 ## 저작권 안내
 
